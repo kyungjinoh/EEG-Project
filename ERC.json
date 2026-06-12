@@ -1,0 +1,1088 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mils",
+    "date": "2026-06-09T17:49:30",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3bc37f98-486f-4662-804c-9d3f5ef7a528",
+            "violations": [
+                {
+                    "description": "Both BIAS_DRV and BIAS_MASTER are attached to the same items; BIAS_DRV will be used in the netlist",
+                    "items": [
+                        {
+                            "description": "Label 'BIAS_DRV'",
+                            "pos": {
+                                "x": 23.0,
+                                "y": 36.5
+                            },
+                            "uuid": "13c3dd39-a50b-4590-a042-e8eccc4cb5b6"
+                        },
+                        {
+                            "description": "Label 'BIAS_MASTER'",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 32.5
+                            },
+                            "uuid": "c7f1a6f3-56cf-4ec8-a3d8-ad9c04692303"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "multiple_net_names"
+                },
+                {
+                    "description": "Symbol 'Conn_01x05' doesn't match copy in library 'Connector_Generic'",
+                    "items": [
+                        {
+                            "description": "Symbol U_IP1 [Conn_01x05]",
+                            "pos": {
+                                "x": 68.0,
+                                "y": 92.5
+                            },
+                            "uuid": "4e775f31-9f5c-4c64-95dc-a3edb40a12ab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 76.0,
+                                "y": 57.0
+                            },
+                            "uuid": "bc27c7f3-5144-49fb-b554-18e5169bf8e2"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Global Label 'DVDD'",
+                            "pos": {
+                                "x": 85.5,
+                                "y": 30.0
+                            },
+                            "uuid": "00035e2e-94ff-4de2-a6c2-5c1815d3bf3f"
+                        },
+                        {
+                            "description": "Label 'DVDD'",
+                            "pos": {
+                                "x": 131.5,
+                                "y": 46.0
+                            },
+                            "uuid": "1a70d3d1-d123-4342-ad1d-da4fcb9ec3e2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.5,
+                                "y": 39.5
+                            },
+                            "uuid": "7e460fb1-1e0a-456c-9e05-e1378a22cec5"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.5,
+                                "y": 40.5
+                            },
+                            "uuid": "7e3f3ef8-d189-475a-b02b-005983adab26"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.5,
+                                "y": 41.5
+                            },
+                            "uuid": "fd8699d1-655d-4d84-9d1c-754e1378cc8e"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U1 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 91.5,
+                                "y": 43.5
+                            },
+                            "uuid": "8b9ba6f2-f2b4-48f8-8929-b58e5aa221e3"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Global Label 'RAW'",
+                            "pos": {
+                                "x": 116.0,
+                                "y": 84.0
+                            },
+                            "uuid": "4e318efc-42f2-48ee-9062-28269648ff4f"
+                        },
+                        {
+                            "description": "Label 'RAW'",
+                            "pos": {
+                                "x": 66.0,
+                                "y": 92.5
+                            },
+                            "uuid": "6f390752-bb5a-4998-abd0-94be38664784"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 214.5,
+                                "y": 48.0
+                            },
+                            "uuid": "a99c5225-9369-4555-899e-ae198f543e20"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 217.0,
+                                "y": 104.0
+                            },
+                            "uuid": "2bff5144-647e-4817-aefb-43b87a3f2c90"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Global Label 'DGND'",
+                            "pos": {
+                                "x": 222.0,
+                                "y": 80.0
+                            },
+                            "uuid": "01ece955-75fc-4cce-9623-992cce03fd16"
+                        },
+                        {
+                            "description": "Label 'DGND'",
+                            "pos": {
+                                "x": 131.5,
+                                "y": 65.5
+                            },
+                            "uuid": "e553c089-454f-4c98-a0f8-709d5145e03e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 230.0,
+                                "y": 30.5
+                            },
+                            "uuid": "f9c62b02-1dce-4cd4-a26b-f2179603b9f1"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 230.0,
+                                "y": 31.5
+                            },
+                            "uuid": "8618a3b5-843e-41c1-a5e8-ebcc8eb4fdea"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 230.0,
+                                "y": 32.5
+                            },
+                            "uuid": "23d13c7b-b419-44d7-be3c-3df0666f4a99"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U2 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 230.0,
+                                "y": 34.5
+                            },
+                            "uuid": "de0a86e7-4b86-44dd-a4d1-0b3369e24675"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 232.5,
+                                "y": 86.5
+                            },
+                            "uuid": "a1f1a9cc-b366-49dd-be2c-c2c6aeefe6bc"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 232.5,
+                                "y": 87.5
+                            },
+                            "uuid": "773c55f3-06ef-422d-a2dc-a56b26eaacc8"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 232.5,
+                                "y": 88.5
+                            },
+                            "uuid": "957d85e9-c471-4499-aadd-0859b10218ec"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U3 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 232.5,
+                                "y": 90.5
+                            },
+                            "uuid": "6eb35b81-3ad9-4e6f-9535-51ddf35cc9ab"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 313.0,
+                                "y": 49.0
+                            },
+                            "uuid": "0653708c-fe1d-47d2-b843-fd0111e414b9"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 313.5,
+                                "y": 103.0
+                            },
+                            "uuid": "d1a3aac5-4fd1-49f9-b11d-c1654e7491c7"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 328.5,
+                                "y": 31.5
+                            },
+                            "uuid": "37efb711-8569-4511-ae46-b1ea03a58ef9"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 328.5,
+                                "y": 32.5
+                            },
+                            "uuid": "6144cd92-636e-435e-b71c-e4b583e50837"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 328.5,
+                                "y": 33.5
+                            },
+                            "uuid": "9e4ebb70-480e-415c-8021-30e675532dfb"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U4 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 328.5,
+                                "y": 35.5
+                            },
+                            "uuid": "13b606ac-c98c-4098-9e5c-3c051018063c"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 329.0,
+                                "y": 85.5
+                            },
+                            "uuid": "5a86e48e-b8aa-478e-a544-fd870bb3ec98"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 329.0,
+                                "y": 86.5
+                            },
+                            "uuid": "0affa59a-285f-4b87-9c95-63db379aa3d6"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 329.0,
+                                "y": 87.5
+                            },
+                            "uuid": "68d98d08-abfb-496d-8ef6-4ef9f337f877"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U5 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 329.0,
+                                "y": 89.5
+                            },
+                            "uuid": "7f1e75a7-ecc8-4620-a93d-c44ed3cf4690"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Local and global labels have same name",
+                    "items": [
+                        {
+                            "description": "Global Label 'AGND'",
+                            "pos": {
+                                "x": 409.5,
+                                "y": 81.0
+                            },
+                            "uuid": "10393f22-f30c-41d8-bc3a-e95a86d6f932"
+                        },
+                        {
+                            "description": "Label 'AGND'",
+                            "pos": {
+                                "x": 377.0,
+                                "y": 119.5
+                            },
+                            "uuid": "14945b9d-c5dc-47bd-8c0f-54ed711564d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "same_local_global_label"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 413.5,
+                                "y": 49.5
+                            },
+                            "uuid": "f4b2672f-9c06-4021-9749-4a6b935a89e4"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U7 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 416.0,
+                                "y": 109.5
+                            },
+                            "uuid": "642bdd80-51ff-494a-ad59-769ae7d2e196"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 429.0,
+                                "y": 32.0
+                            },
+                            "uuid": "b55d74e2-a3b9-4b93-ab94-6e681b5b120e"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 429.0,
+                                "y": 33.0
+                            },
+                            "uuid": "1014d5af-bd2f-4100-a64d-4578ef50539c"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 429.0,
+                                "y": 34.0
+                            },
+                            "uuid": "f4ed220b-4305-40bc-8099-4e7263721651"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U6 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 429.0,
+                                "y": 36.0
+                            },
+                            "uuid": "b90d28ac-5903-4a0e-a372-1a47f68f3f9a"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U7 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 431.5,
+                                "y": 92.0
+                            },
+                            "uuid": "c6979667-f4eb-41ed-930a-1abc54553626"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U7 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 431.5,
+                                "y": 93.0
+                            },
+                            "uuid": "e7350ba4-3189-420b-8722-91469a7519b7"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U7 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 431.5,
+                                "y": 94.0
+                            },
+                            "uuid": "046a33ce-7af7-4114-bfaa-d79b744c10c7"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U7 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 431.5,
+                                "y": 96.0
+                            },
+                            "uuid": "52536956-e741-4937-86da-876554904925"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 24 [VREFP, Bidirectional, Line]",
+                            "pos": {
+                                "x": 514.0,
+                                "y": 52.0
+                            },
+                            "uuid": "28fa75a7-1f25-4a47-abcc-ea270e1d6ae8"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG02 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 63.5,
+                                "y": 62.5
+                            },
+                            "uuid": "cc131212-48e1-45c9-b022-8962d70621e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 46 [GPIO4, Bidirectional, Line]",
+                            "pos": {
+                                "x": 529.5,
+                                "y": 34.5
+                            },
+                            "uuid": "611f9cf7-8395-4574-ba66-0e36033f7885"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 45 [GPIO3, Bidirectional, Line]",
+                            "pos": {
+                                "x": 529.5,
+                                "y": 35.5
+                            },
+                            "uuid": "9c59c35f-29c6-4e2b-89e2-3b08f6e572a6"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 44 [GPIO2, Bidirectional, Line]",
+                            "pos": {
+                                "x": 529.5,
+                                "y": 36.5
+                            },
+                            "uuid": "f1d8fb60-17dd-4a44-a6e2-1e0936679530"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Bidirectional and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U8 Pin 42 [GPIO1, Bidirectional, Line]",
+                            "pos": {
+                                "x": 529.5,
+                                "y": 38.5
+                            },
+                            "uuid": "ac9d0b54-88cc-46f8-abcd-43b3c7c8e69d"
+                        },
+                        {
+                            "description": "Symbol PWR_FLAG04 Pin 1 [pwr, Power output, Line]",
+                            "pos": {
+                                "x": 86.0,
+                                "y": 57.5
+                            },
+                            "uuid": "a7b2ae7b-3e3c-4c02-8591-a54747630952"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "pin_to_pin"
+                }
+            ]
+        }
+    ],
+    "source": "EEG_BLE.kicad_sch"
+}
